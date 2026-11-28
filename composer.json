@@ -1,0 +1,46 @@
+{
+    "name": "saascity/mautic-ai-robots-bundle",
+    "description": "Mautic 5 marketing automation plugin serving clean AI crawler robots.txt directives (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot) while safeguarding admin and tracking routes.",
+    "type": "mautic-plugin",
+    "license": "MIT",
+    "homepage": "https://saascity.io/free-tools/robots-txt-generator",
+    "keywords": [
+        "mautic",
+        "mautic-plugin",
+        "robots-txt",
+        "ai-crawlers",
+        "gptbot",
+        "claudebot",
+        "perplexitybot",
+        "seo"
+    ],
+    "authors": [
+        {
+            "name": "SaaSCity",
+            "homepage": "https://saascity.io"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nyyhao/mautic-saascity-ai-robots/issues",
+        "source": "https://github.com/nyyhao/mautic-saascity-ai-robots",
+        "docs": "https://saascity.io/free-tools/robots-txt-generator"
+    },
+    "require": {
+        "php": "^8.1",
+        "mautic/core-lib": "^5.0",
+        "symfony/event-dispatcher": "^5.4 || ^6.4",
+        "symfony/http-foundation": "^5.4 || ^6.4",
+        "symfony/http-kernel": "^5.4 || ^6.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "MauticPlugin\\SaaSCityAiRobotsBundle\\": ""
+        }
+    },
+    "extra": {
+        "install-directory-name": "SaaSCityAiRobotsBundle"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
